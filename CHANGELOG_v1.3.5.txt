@@ -1,0 +1,14 @@
+FDT — Version de test 1.3.5
+
+Modification ciblée : sélection des ampoules électrolytiques dans une perfusion IV.
+
+1) Ampoules courantes : boutons rapides. Chaque clic ajoute une ampoule et incrémente le compteur.
+   Références reconnues automatiquement depuis Data.json : KCl 10 %, NaCl 10 %, CaCl2 10 %, MgSO4 15 %.
+2) Autres ampoules : liste déroulante distincte avec quantité saisissable, puis bouton Ajouter.
+3) Sélection actuelle : affichage des références et quantités, possibilité de retirer une unité ou de supprimer une référence.
+4) Les quantités sélectionnées sont intégrées à la prescription de perfusion (electrolyteAdditions), comme dans la version précédente.
+5) Le calcul de débit reste inchangé ; l'aperçu affiche aussi les ampoules et quantités choisies.
+
+La base Data.json est reprise sans modification depuis le paquet v1.3.4. Les anciennes versions HTML sont conservées dans Original/.
+
+Limite : cette version est un prototype logiciel de saisie. Elle ne valide pas la pertinence clinique, les doses, les concentrations finales ou les compatibilités. Toute prescription doit être vérifiée par le médecin selon les protocoles locaux et les caractéristiques exactes des produits disponibles.

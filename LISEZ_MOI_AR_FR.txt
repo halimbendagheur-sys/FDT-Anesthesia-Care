@@ -1,0 +1,24 @@
+FDT — VERSION DE TEST 1.3.5
+
+طريقة التجربة:
+1. فك ضغط المجلد كاملاً في مكان عادي على الحاسوب.
+2. افتح FDT_local_v1.3.5_TEST.html بواسطة Chrome أو Edge.
+3. ادخل إلى واجهة الطبيب، ثم أضف وصفة من نوع Perfusion IV / IVL (حسب تسمية الفئات في التطبيق).
+4. في قسم Électrolytes à ajouter:
+   - اضغط على أزرار الأمبولات الشائعة. كل ضغطة تزيد العدد بواحد.
+   - للأمبولات الأخرى اخترها من القائمة، اكتب الكمية، ثم اضغط Ajouter.
+   - راجع Sélection actuelle؛ زر (−) ينقص أمبولة واحدة، وزر (×) يحذف الصنف.
+5. احفظ الوصفة وتأكد من ظهور أسماء الأمبولات وكمياتها في الوصفة والملخص.
+6. لا تستبدل ملفات النسخ الأصلية. Data.json المرفق نسخة من قاعدة v1.3.4.
+
+مهم: هذه نسخة اختبار برمجية وليست أداة معتمدة لاتخاذ قرارات علاجية. لا تعتمد على الاختيار الآلي لتحديد الجرعات أو التراكيز أو التوافقات. يجب التحقق الطبي من كل وصفة وفق بروتوكول المؤسسة ونشرة المستحضر.
+
+FRANÇAIS
+1. Extraire le dossier ZIP.
+2. Ouvrir FDT_local_v1.3.5_TEST.html avec Chrome ou Edge.
+3. Dans l'interface Médecin, ouvrir une prescription de type Perfusion.
+4. Cliquer sur les boutons des ampoules courantes : chaque clic ajoute une unité.
+5. Pour les autres ampoules, choisir dans la liste, saisir la quantité et cliquer sur Ajouter.
+6. Vérifier la sélection, puis enregistrer la prescription. Les quantités doivent apparaître dans le récapitulatif.
+
+La version est destinée aux essais logiciels uniquement. Vérifier médicalement toute prescription, concentration, compatibilité, dilution et vitesse selon les protocoles locaux et les notices des produits.
